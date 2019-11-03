@@ -45,6 +45,7 @@
 - `'+'` - select all files
 - `'-'` - unselect all selected files
 - `'\'` - invert selection
+- `A`..`Z` - quick search of file/directory name _(starting letter)_
 - `1`..`4` - mount selected TRD/MBD disk image to drive
 - `F1` - show help file
 - `F2` - select destination directory
